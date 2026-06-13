@@ -1,0 +1,14 @@
+﻿{
+    "symbol_list": [
+        {
+            "XRPUSDT": {
+                "user_minOrderAmt": 5.5,
+                "recomended_balance": 104.5
+            }
+        }
+    ],
+    "user_uid": "41085914",
+    "user_api_key": "5inBiKBzsAhBs2ghAi",
+    "user_api_secret": "tOpdN1FpXB5PqHL9t9uMzqXKNc3bLAhEEUDW",
+    "user_chat_id": "1344504559"
+}

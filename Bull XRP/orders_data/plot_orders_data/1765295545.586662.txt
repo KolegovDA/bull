@@ -1,0 +1,1 @@
+﻿{"ask_price": [[1765295545.574092, 0.2219]], "stat_price": [], "grid_step_triger": [], "grid_step_tral": [], "open_order_price": [], "tp_close_triger": [], "tp_close_tral": [], "close_order_price": []}
